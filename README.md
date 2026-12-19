@@ -1,6 +1,4 @@
-# SesimiDuyanVarmi - Hybrid Under-Rubble Disaster Communication Architecture (v2)
-
-# Hybrid Under-Rubble Disaster Communication Architecture (v2.1)
+# SesimiDuyanVarmi - Hybrid Under-Rubble Disaster Communication Architecture
 
 > **[Türkçe README için tıklayın / Read in Turkish](README.tr.md)**
 
